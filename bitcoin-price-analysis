@@ -1,0 +1,87 @@
+# ₿ Bitcoin Price Analysis – ECO 520 Final Project
+
+### 📋 Overview
+This project explores **Bitcoin price dynamics** using business analytics and machine learning techniques.  
+The dataset includes **1-minute interval Bitcoin OHLC and volume data**, making it ideal for analyzing volatility and predictive trends.
+
+---
+
+## 🎯 Objectives
+- Analyze Bitcoin price and volume relationships using statistical methods.  
+- Apply machine learning models (Regression, Random Forest, Neural Network) to forecast price trends.  
+- Identify how market volume influences short-term price movements.  
+- Develop actionable insights for investors and financial analysts.
+
+---
+
+## 🧮 Data & Methodology
+- **Data:** 1-minute Bitcoin OHLC (Open, High, Low, Close) and transaction volume.  
+- **Tools Used:** R / Python, ggplot2, dplyr, scikit-learn, TensorFlow.  
+- **Methods:**
+  - Descriptive Analytics (Histograms, Scatterplots)
+  - Correlation & ANOVA Analysis
+  - Clustering (K-Means)
+  - Linear and Logistic Regression
+  - Random Forest
+  - Neural Network
+
+---
+
+## 📊 Key Analyses
+
+| Method | Description | Outcome |
+|--------|--------------|----------|
+| Histogram | Distribution of Bitcoin close prices | Price volatility identified |
+| Correlation | Relationship between volume & price | Weak correlation |
+| ANOVA | Price variation significance test | Statistically significant |
+| K-Means Clustering | Grouped similar price movements | Identified market segments |
+| Linear Regression | Predicted prices using time/volume | Strong correlation with previous price |
+| Logistic Regression | Classified price direction | Moderate accuracy |
+| Random Forest | Ensemble model | High predictive accuracy |
+| Neural Network | Deep learning model | Best performance for non-linear patterns |
+
+---
+
+## 🧠 Key Findings
+- Bitcoin price is **strongly dependent on previous prices** (autocorrelation).  
+- **Trading volume weakly influences** short-term price movements.  
+- **Machine learning models (RF & NN)** outperform traditional regression models.  
+- Statistical tests confirm **significant price differences** over time intervals.  
+
+---
+
+## 💡 Recommendations
+- Use **Random Forest or Neural Network** models for more accurate short-term forecasting.  
+- Integrate **macroeconomic and social media data** to enhance model precision.  
+- Apply this framework to **diversified crypto portfolios** for better risk management.  
+
+---
+
+## 🧰 Tools & Libraries
+- **R / Python**
+- **ggplot2, dplyr**
+- **scikit-learn, TensorFlow**
+- **Excel / Tableau (visualization)**
+
+---
+
+## 👥 Team Members
+- Snehalatha Gupta  
+- Anumula  
+- Suhaniben Krupal Chaudhari  
+- Raghuvarun Kancharla  
+
+📅 **Course:** ECO 520 – Business Analytics  
+🏫 **DePaul University**  
+👨‍🏫 **Instructor:** Dr. Jin Man Lee  
+
+---
+
+## 📚 References
+- Kaggle Bitcoin OHLC Data  
+- DePaul ECO 520 Course Dataset  
+- Dr. Lee, J.M. (2024). *Business Analytics in Financial Markets*  
+
+---
+
+> _This project showcases the use of analytics and AI in forecasting cryptocurrency prices and understanding market behavior._
